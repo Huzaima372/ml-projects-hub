@@ -1,0 +1,678 @@
+{
+  "house": {
+    "features": [
+      "MedInc",
+      "HouseAge",
+      "AveRooms",
+      "AveBedrms",
+      "Population",
+      "AveOccup",
+      "Latitude",
+      "Longitude"
+    ],
+    "ranges": {
+      "MedInc": [
+        1.07,
+        10.597
+      ],
+      "HouseAge": [
+        4.0,
+        52.0
+      ],
+      "AveRooms": [
+        2.581,
+        10.357
+      ],
+      "AveBedrms": [
+        0.873,
+        2.128
+      ],
+      "Population": [
+        88.0,
+        5805.83
+      ],
+      "AveOccup": [
+        1.537,
+        5.395
+      ],
+      "Latitude": [
+        32.68,
+        40.626
+      ],
+      "Longitude": [
+        -123.22,
+        -116.29
+      ]
+    },
+    "median": {
+      "MedInc": 3.535,
+      "HouseAge": 29.0,
+      "AveRooms": 5.229,
+      "AveBedrms": 1.049,
+      "Population": 1166.0,
+      "AveOccup": 2.818,
+      "Latitude": 34.26,
+      "Longitude": -118.49
+    },
+    "results": {
+      "original": {
+        "name": "Linear regression (original)",
+        "r2": 0.6014,
+        "mae": 0.5358
+      },
+      "new": {
+        "name": "Gradient boosting",
+        "r2": 0.8452,
+        "mae": 0.2991
+      }
+    },
+    "interval": 0.459,
+    "cap": 5.0,
+    "share_capped": 0.0481,
+    "rows": 20640
+  },
+  "marks": {
+    "points": [
+      [
+        0,
+        25
+      ],
+      [
+        0,
+        28
+      ],
+      [
+        0,
+        26
+      ],
+      [
+        0,
+        27
+      ],
+      [
+        0,
+        24
+      ],
+      [
+        2,
+        40
+      ],
+      [
+        2,
+        42
+      ],
+      [
+        2,
+        39
+      ],
+      [
+        2,
+        41
+      ],
+      [
+        2,
+        40
+      ],
+      [
+        3,
+        50
+      ],
+      [
+        3,
+        49
+      ],
+      [
+        3,
+        51
+      ],
+      [
+        3,
+        50
+      ],
+      [
+        3,
+        48
+      ],
+      [
+        4,
+        60
+      ],
+      [
+        4,
+        61
+      ],
+      [
+        4,
+        59
+      ],
+      [
+        4,
+        60
+      ],
+      [
+        4,
+        62
+      ],
+      [
+        5,
+        70
+      ],
+      [
+        5,
+        72
+      ],
+      [
+        5,
+        68
+      ],
+      [
+        5,
+        71
+      ],
+      [
+        5,
+        69
+      ],
+      [
+        6,
+        80
+      ],
+      [
+        6,
+        78
+      ],
+      [
+        6,
+        81
+      ],
+      [
+        6,
+        79
+      ],
+      [
+        6,
+        80
+      ],
+      [
+        7,
+        90
+      ],
+      [
+        7,
+        88
+      ],
+      [
+        7,
+        92
+      ],
+      [
+        7,
+        89
+      ],
+      [
+        7,
+        91
+      ],
+      [
+        8,
+        95
+      ],
+      [
+        8,
+        94
+      ],
+      [
+        8,
+        96
+      ],
+      [
+        8,
+        95
+      ],
+      [
+        8,
+        97
+      ],
+      [
+        9,
+        98
+      ],
+      [
+        9,
+        97
+      ],
+      [
+        9,
+        99
+      ],
+      [
+        9,
+        98
+      ],
+      [
+        9,
+        96
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        10,
+        99
+      ],
+      [
+        10,
+        100
+      ],
+      [
+        10,
+        98
+      ],
+      [
+        10,
+        99
+      ]
+    ],
+    "line": {
+      "grid": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0,
+        1.25,
+        1.5,
+        1.75,
+        2.0,
+        2.25,
+        2.5,
+        2.75,
+        3.0,
+        3.25,
+        3.5,
+        3.75,
+        4.0,
+        4.25,
+        4.5,
+        4.75,
+        5.0,
+        5.25,
+        5.5,
+        5.75,
+        6.0,
+        6.25,
+        6.5,
+        6.75,
+        7.0,
+        7.25,
+        7.5,
+        7.75,
+        8.0,
+        8.25,
+        8.5,
+        8.75,
+        9.0,
+        9.25,
+        9.5,
+        9.75,
+        10.0
+      ],
+      "linear": [
+        27.68,
+        29.68,
+        31.68,
+        33.67,
+        35.67,
+        37.67,
+        39.67,
+        41.66,
+        43.66,
+        45.66,
+        47.65,
+        49.65,
+        51.65,
+        53.65,
+        55.64,
+        57.64,
+        59.64,
+        61.63,
+        63.63,
+        65.63,
+        67.62,
+        69.62,
+        71.62,
+        73.62,
+        75.61,
+        77.61,
+        79.61,
+        81.6,
+        83.6,
+        85.6,
+        87.6,
+        89.59,
+        91.59,
+        93.59,
+        95.58,
+        97.58,
+        99.58,
+        101.58,
+        103.57,
+        105.57,
+        107.57
+      ],
+      "curve": [
+        26.0,
+        27.8,
+        29.6,
+        31.4,
+        33.2,
+        35.0,
+        36.8,
+        38.6,
+        40.4,
+        42.7,
+        45.0,
+        47.3,
+        49.6,
+        52.3,
+        55.0,
+        57.7,
+        60.4,
+        62.8,
+        65.2,
+        67.6,
+        70.0,
+        72.4,
+        74.8,
+        77.2,
+        79.6,
+        82.2,
+        84.8,
+        87.4,
+        90.0,
+        91.35,
+        92.7,
+        94.05,
+        95.4,
+        95.95,
+        96.5,
+        97.05,
+        97.6,
+        98.0,
+        98.4,
+        98.8,
+        99.2
+      ]
+    },
+    "results": {
+      "original": {
+        "name": "Straight line (original)",
+        "r2": 0.9679,
+        "mae": 3.57
+      },
+      "new": {
+        "name": "Rising curve capped at 100 (isotonic)",
+        "r2": 0.9969,
+        "mae": 1.14
+      }
+    },
+    "linear_at_10h": 107.6,
+    "original_eval": "MAE/MSE/RMSE were computed on the same 50 rows the model was trained on",
+    "rows": 50
+  },
+  "pakistan": {
+    "components": [
+      "Midterm_Score",
+      "Final_Score",
+      "Assignments_Avg",
+      "Quizzes_Avg",
+      "Participation_Score",
+      "Projects_Score"
+    ],
+    "weights": [
+      0.167,
+      0.167,
+      0.167,
+      0.167,
+      0.167,
+      0.167
+    ],
+    "total_r2": 1.0,
+    "grade_bands": {
+      "A": [
+        85.15,
+        94.14
+      ],
+      "B": [
+        70.02,
+        84.81
+      ],
+      "C": [
+        55.01,
+        69.97
+      ],
+      "D": [
+        42.74,
+        54.99
+      ],
+      "F": [
+        39.06,
+        39.06
+      ]
+    },
+    "grade_cutoffs": [
+      [
+        "A",
+        85
+      ],
+      [
+        "B",
+        70
+      ],
+      [
+        "C",
+        55
+      ],
+      [
+        "D",
+        40
+      ],
+      [
+        "F",
+        0
+      ]
+    ],
+    "grade_counts": {
+      "C": 620,
+      "B": 247,
+      "D": 127,
+      "A": 5,
+      "F": 1
+    },
+    "final_correlations": {
+      "Age": 0.037,
+      "Attendance (%)": -0.013,
+      "Midterm_Score": -0.008,
+      "Assignments_Avg": 0.012,
+      "Quizzes_Avg": -0.024,
+      "Participation_Score": 0.049,
+      "Projects_Score": -0.002,
+      "study_hour_per_week": 0.037,
+      "stress_level": -0.047
+    },
+    "final_mean": 64.41,
+    "final_std": 20.03,
+    "results": {
+      "original": {
+        "name": "Linear regression: study hours + midterm \u2192 final",
+        "r2": -0.01
+      },
+      "all_features": {
+        "name": "Linear regression: all 14 columns \u2192 final",
+        "r2": -0.0325
+      }
+    },
+    "rows": 1000
+  },
+  "diabetes": {
+    "features": [
+      "Pregnancies",
+      "Glucose",
+      "BloodPressure",
+      "SkinThickness",
+      "Insulin",
+      "BMI",
+      "DiabetesPedigreeFunction",
+      "Age"
+    ],
+    "median": {
+      "Pregnancies": 3.0,
+      "Glucose": 117.0,
+      "BloodPressure": 72.0,
+      "SkinThickness": 23.0,
+      "Insulin": 30.5,
+      "BMI": 32.0,
+      "DiabetesPedigreeFunction": 0.372,
+      "Age": 29.0
+    },
+    "zeros": {
+      "Glucose": 5,
+      "BloodPressure": 35,
+      "SkinThickness": 227,
+      "Insulin": 374,
+      "BMI": 11
+    },
+    "results": {
+      "original_split": {
+        "accuracy": 0.7727,
+        "sensitivity": 0.5185,
+        "specificity": 0.91,
+        "auc": 0.7911,
+        "confusion": {
+          "tn": 91,
+          "fp": 9,
+          "fn": 26,
+          "tp": 28
+        }
+      },
+      "cv10": {
+        "accuracy": 0.7773,
+        "sensitivity": 0.5597,
+        "specificity": 0.894,
+        "auc": 0.827,
+        "confusion": {
+          "tn": 447,
+          "fp": 53,
+          "fn": 118,
+          "tp": 150
+        }
+      },
+      "original_reported_test_accuracy": 0.7727,
+      "logreg_cv_auc": 0.8342
+    },
+    "weights": {
+      "Pregnancies": 0.326,
+      "Glucose": 0.952,
+      "BloodPressure": -0.197,
+      "SkinThickness": -0.076,
+      "Insulin": -0.051,
+      "BMI": 0.573,
+      "DiabetesPedigreeFunction": 0.239,
+      "Age": 0.072
+    },
+    "rows": 768,
+    "positive_share": 0.349
+  },
+  "heart": {
+    "features": [
+      "age",
+      "sex",
+      "cp",
+      "trestbps",
+      "chol",
+      "fbs",
+      "restecg",
+      "thalach",
+      "exang",
+      "oldpeak",
+      "slope",
+      "ca",
+      "thal"
+    ],
+    "median": {
+      "age": 55.0,
+      "sex": 1.0,
+      "cp": 1.0,
+      "trestbps": 130.0,
+      "chol": 240.0,
+      "fbs": 0.0,
+      "restecg": 1.0,
+      "thalach": 153.0,
+      "exang": 0.0,
+      "oldpeak": 0.8,
+      "slope": 1.0,
+      "ca": 0.0,
+      "thal": 2.0
+    },
+    "results": {
+      "original": {
+        "split31": {
+          "accuracy": 0.7419,
+          "sensitivity": 0.7647,
+          "specificity": 0.7143,
+          "auc": 0.8739,
+          "confusion": {
+            "tn": 10,
+            "fp": 4,
+            "fn": 4,
+            "tp": 13
+          }
+        },
+        "cv10": {
+          "accuracy": 0.8152,
+          "sensitivity": 0.8667,
+          "specificity": 0.7536,
+          "auc": 0.8985,
+          "confusion": {
+            "tn": 104,
+            "fp": 34,
+            "fn": 22,
+            "tp": 143
+          }
+        }
+      },
+      "new": {
+        "split31": {
+          "accuracy": 0.8065,
+          "sensitivity": 0.8235,
+          "specificity": 0.7857,
+          "auc": 0.8655,
+          "confusion": {
+            "tn": 11,
+            "fp": 3,
+            "fn": 3,
+            "tp": 14
+          }
+        },
+        "cv10": {
+          "accuracy": 0.8581,
+          "sensitivity": 0.8848,
+          "specificity": 0.8261,
+          "auc": 0.916,
+          "confusion": {
+            "tn": 114,
+            "fp": 24,
+            "fn": 19,
+            "tp": 146
+          }
+        }
+      }
+    },
+    "rows": 303,
+    "positive_share": 0.5446
+  },
+  "sklearn_version": "1.9.1",
+  "trained_at": "2026-12-08 20:46 UTC",
+  "trained_in_seconds": 3.4
+}
