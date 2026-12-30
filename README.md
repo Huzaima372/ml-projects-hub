@@ -26,6 +26,10 @@ and turned into one web app you can use in the browser.
 └── render.yaml         Render Blueprint
 ```
 
+The [ML Projects Hub walkthrough](https://aneeqorax.site/work/ml-projects-hub/) gives a
+short introduction to the five experiments. To reproduce the comparisons, use the
+training and API instructions below.
+
 ## What was found and fixed
 
 Every model was first re-run exactly as the notebook had it, on the notebook's own split, so the "before" numbers are fair. Cross-validation was then added because several test sets are tiny.
